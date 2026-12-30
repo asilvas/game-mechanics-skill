@@ -6,6 +6,8 @@ A skill for Claude Code with 20 game design mechanics that make games fun. Ask C
 
 The mechanics, texts and prompts are by **Gogna** ([@gognaa on X](https://x.com/gognaa)), from [this post](https://x.com/gognaa/status/2137959034422776174). This repository is an unofficial transcription of its 20 images, packaged as a skill. The descriptions of the drawings and the section "How to use it" were added here. All rights to the original content belong to its author.
 
+Skill packaged by **LuisMDev** ([@LuisMDev on X](https://x.com/LuisMDev)). I'm building a game with AI agents and sharing what works along the way.
+
 ## Install
 
 For all your projects:
